@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "description": "Buy groceries and cook dinner",
+    "status": "in-progress",
+    "createdAt": "2025-12-10T05:48:41.686Z",
+    "updatedAt": "2025-12-10T10:34:02.821Z"
+  },
+  {
+    "id": 3,
+    "description": "Buy groceries",
+    "status": "todo",
+    "createdAt": "2025-12-10T10:31:25.781Z",
+    "updatedAt": "2025-12-10T10:31:25.781Z"
+  },
+  {
+    "id": 4,
+    "description": "Finish thesis",
+    "status": "todo",
+    "createdAt": "2025-12-10T10:31:25.839Z",
+    "updatedAt": "2025-12-10T10:31:25.839Z"
+  }
+]
